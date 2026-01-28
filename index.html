@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game folder</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-white">
+   
+     <div class=" py-20">
+        <div class="max-w-330 m-auto bg-white " >
+             <!-- screen box 1 part start  -->
+            <div class="w-150 bg-neutral-60 shadow-2xl text-center items-center m-auto pt-10"        id="fstScreen" >
+                <h1 class="text-[40px] font-bold text-black pb-5" id="fstText">Wanna Play game?</h1>
+                <input type="text" placeholder="What is your name" class="text-black p-2.5 border border-black w-100 rounded-[20px] mb-7.5" id="fstInput">
+                <div class="pb-20 mx-auto">
+                    <button class=" mx-auto" id="fstBtn">
+                        <a href="#" class="p-2.5 rounded-[20px] bg-[#7041D3] ">Start Game</a>
+                    </button>
+                </div>
+
+                <div class="w-full bg-red-400 hidden" id="fstErrow">
+                    <h2>Name Is Missing</h2>
+                </div>
+            </div>
+            <!-- screen box 1 part end  -->
+
+            <!-- screen box 2 part start  -->
+             <div class="w-150 bg-neutral-60 shadow-2xl text-center items-center m-auto pt-10 hidden"     id="twoScreen" >
+                <h1 class="text-[40px] font-bold text-black pb-5" id="twoText">Player - 1</h1>
+                <input type="text" placeholder="Give a number" class="text-black p-2.5 border border-black w-100 rounded-[20px] mb-7.5" id="twoInput">
+                <div class="pb-20 mx-auto">
+                    <button class=" mx-auto" id="twoBtn">
+                        <a href="#" class="p-2.5 rounded-[20px] bg-[#7041D3] ">Let’s Play</a>
+                    </button>
+                </div>
+
+                <div class="w-full bg-red-400 hidden" id="twoErrow">
+                    <h2>Please give a number</h2>
+                </div>
+            </div>
+            <!-- screen box 2 part end  -->
+
+
+            <!-- screen box 3 part start  -->
+             <div class="w-150 bg-neutral-60 shadow-2xl text-center items-center m-auto pt-10 hidden"    id="threeScreen" >
+                <h1 class="text-[40px] font-bold text-black pb-5" id="threeText">Player - 2 Name</h1>
+                <input type="text" placeholder="What is your name" class="text-black p-2.5 border border-black w-100 rounded-[20px] mb-7.5" id="threeInput">
+                <div class="pb-20 mx-auto">
+                    <button class=" mx-auto" id="threeBtn">
+                        <a href="#" class="p-2.5 rounded-[20px] bg-[#7041D3] ">Start Game</a>
+                    </button>
+                </div>
+
+                <div class="w-full bg-red-400 hidden" id="threeErrow">
+                    <h2>Name Is Missing</h2>
+                </div>
+            </div>
+            <!-- screen box 3 part end  -->
+
+
+
+            <!-- screen box 2 part start  -->
+             <div class="w-150 bg-neutral-60 shadow-2xl text-center items-center m-auto pt-10 hidden"     id="fourScreen" >
+                <h1 class="text-[40px] font-bold text-black pb-5" id="fourText">Player - 2</h1>
+                <input type="text" placeholder="Guess a number" class="text-black p-2.5 border border-black w-100 rounded-[20px] mb-7.5" id="fourInput">
+                <div class="pb-20 mx-auto">
+                    <button class=" mx-auto" id="fourBtn">
+                        <a href="#" class="p-2.5 rounded-[20px] bg-[#7041D3] ">Guess</a>
+                    </button>
+                </div>
+
+                <div class="w-full bg-red-400 hidden" id="fourErrow">
+                    <h2>Please give a number</h2>
+                </div>
+            </div>
+            <!-- screen box 2 part end  -->
+        </div>
+     </div>
+
+    
+
+    
+
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
